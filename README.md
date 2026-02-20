@@ -7,15 +7,15 @@ It also includes a small simon game.
 
 ### Components
 
-Ardiuno uno
-IR receiver
-ws2812b Addressable led strip
-Breadboard and jumper wires
-Samsung remote
-Lamp
+- Ardiuno uno
+- IR receiver
+- ws2812b Addressable led strip
+- Breadboard and jumper wires
+- Samsung remote
+- Lamp
 
 ### Pins
 
-Pin 6 -> IR receiver
-Pin 2 -> Leds
-Pin 0 should be unconnected for random seed
+- Pin 6 -> IR receiver
+- Pin 2 -> Leds
+- Pin 0 should be unconnected for random seed
